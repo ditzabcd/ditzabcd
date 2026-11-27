@@ -1,16 +1,25 @@
-## Hi there 👋
+### Hi, I'm Ditz 👋
 
-<!--
-**ditzabcd/ditzabcd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Android kernel tinkerer & low-level systems enthusiast. Building lightweight tools for KernelSU, APatch, and Linux VFS.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Featured Project
+- **[VoidZMount](https://github.com/ditzabcd/VoidZMount)** — Kernel-level VFS path redirection metamodule for KernelSU & APatch with zero OverlayFS overhead.
+
+---
+
+#### Tech Stack & Tools
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![Zig](https://img.shields.io/badge/Zig-F7A41D?style=flat-square&logo=zig&logoColor=white)
+![Linux Kernel](https://img.shields.io/badge/Linux_Kernel-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Shell Script](https://img.shields.io/badge/Shell_Script-121011?style=flat-square&logo=gnu-bash&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
+
+---
+
+#### GitHub Stats
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=ditzabcd&show_icons=true&theme=tokyonight&hide_border=true" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ditzabcd&layout=compact&theme=tokyonight&hide_border=true" height="150" />
+</p>
