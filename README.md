@@ -6,6 +6,7 @@ Android kernel tinkerer & low-level systems enthusiast. Building lightweight too
 
 #### Featured Project
 - **[VoidZMount](https://github.com/ditzabcd/VoidZMount)** — Kernel-level VFS path redirection metamodule for KernelSU & APatch with zero OverlayFS overhead.
+  **[VoidX-Arch](https://github.com/ditzabcd/VoidX-Arch)** — Custom kernel for Arch linux lightweight fast no debug logg or print 
 
 ---
 
