@@ -1,26 +1,13 @@
-### Hi, I'm Ditz 👋
+### ditzabcd
 
-Android kernel tinkerer & low-level systems enthusiast. Building lightweight tools for KernelSU, APatch, and Linux VFS.
+Writing pure C, stripping down Linux kernels, and messing around with VFS internals. Daily driving Arch Linux + Sway.
 
----
+**Active projects:**
+- **[VoidZMount](https://github.com/ditzabcd/VoidZMount)** — Kernel-level VFS path redirection and virtual file injection for KernelSU & APatch. Written in pure C (`add_key` control plane, lock-free RCU lookups, 1024-bit Bloom filter) with a freestanding static CLI compiled via `zig cc`. No OverlayFS, no bind mounts.
+- **[VoidX-Arch](https://github.com/ditzabcd/VoidX-Arch)** — Minimal Arch Linux kernel built from upstream stable. Scoped via `localmodconfig`, LZ4 boot compression, ZSTD modules, and all debug/BTF/tracing bloat stripped out.
 
-#### Featured Project
-- **[VoidZMount](https://github.com/ditzabcd/VoidZMount)** — Kernel-level VFS path redirection metamodule for KernelSU & APatch with zero OverlayFS overhead.
-  **[VoidX-Arch](https://github.com/ditzabcd/VoidX-Arch)** — Custom kernel for Arch linux lightweight fast no debug logg or print 
+**Tools & environment:**
+C (GNU11 / freestanding), Linux VFS & kernel internals, Clang/LLVM, `zig cc`, POSIX sh, Arch Linux (Sway).
 
----
-
-#### Tech Stack & Tools
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![Zig](https://img.shields.io/badge/Zig-F7A41D?style=flat-square&logo=zig&logoColor=white)
-![Linux Kernel](https://img.shields.io/badge/Linux_Kernel-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Shell Script](https://img.shields.io/badge/Shell_Script-121011?style=flat-square&logo=gnu-bash&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
-
----
-
-#### GitHub Stats
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=ditzabcd&show_icons=true&theme=tokyonight&hide_border=true" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ditzabcd&layout=compact&theme=tokyonight&hide_border=true" height="150" />
-</p>
+**Contact:**
+Telegram: [@ditzkrx6886](https://t.me/ditzkrx6886)
