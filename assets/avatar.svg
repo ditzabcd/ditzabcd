@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">ditz avatar</title>
+  <desc id="desc">A loose cream lowercase d with a coral dot on a dark plum background.</desc>
+  <rect width="1024" height="1024" fill="#1c1920"/>
+  <g transform="rotate(-7 512 512)">
+    <path d="M625 257C632 245 659 245 668 258C675 272 670 307 669 337L664 648C664 677 673 692 664 711C654 730 626 731 611 719C599 710 597 692 597 682C570 714 532 732 486 731C394 731 335 669 335 572C335 475 394 412 482 413C527 412 565 426 594 453L601 300C602 280 608 265 625 257ZM493 479C436 477 402 514 403 574C404 634 435 671 490 670C546 671 587 632 588 575C590 519 553 480 493 479Z" fill="#f1e7d7"/>
+    <path d="M729 662C746 658 765 669 767 687C769 706 754 722 735 721C717 721 705 709 707 691C708 678 716 667 729 662Z" fill="#ff9b86"/>
+  </g>
+</svg>
