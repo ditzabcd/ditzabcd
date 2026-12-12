@@ -1,33 +1,99 @@
-<p>
-  <img src="./assets/header.svg" width="100%" alt="hey, i'm ditz. C, kernels and a shell of my own. Arch + Sway, usually in the terminal." />
+<p align="center">
+  <img src="./assets/header.svg" width="1280" alt="hey, i'm ditz. A small setup. A lot to build. C, Linux kernels, Android, and a shell of my own." />
 </p>
 
-I write C, mess around with Linux kernels, and build Android tools.
-Most of the stuff here started with something I wanted on my own machine.
-These days that includes [Voish](https://github.com/ditzabcd/voishshell), the shell I use on Arch.
+<p align="center">
+  <a href="#things-i-build">Projects</a> &nbsp; / &nbsp;
+  <a href="#the-daily-setup">My setup</a> &nbsp; / &nbsp;
+  <a href="https://github.com/ditzabcd?tab=repositories">All repos</a> &nbsp; / &nbsp;
+  <a href="https://t.me/ditzkrx6886">Telegram</a>
+</p>
 
-I like a small setup. Sway, Foot, my own kernel, and tools that don't hang
-around in the background after I'm done with them.
+I write **C**, tinker with **Linux kernels**, and build **Android tools**.
+Most projects here start with something I want to use myself. That includes
+[Voish](https://github.com/ditzabcd/voishshell), the shell I use every day on Arch.
 
-### Things I'm building
+My kind of setup: a tiling desktop, a warm palette, and tools that get out of the way.
+Small dependencies and fewer background processes matter to me. So does keeping things useful.
 
-| Project | What it does |
+### Things I build
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <sub>01 / THE SHELL</sub>
+      <h3><a href="https://github.com/ditzabcd/voishshell">Voish ↗</a></h3>
+      <p>A C11 shell, built for my own terminal. Interactive editing, pipelines, job control, and scripting.</p>
+      <p><code>C11</code> <code>Linux</code> <code>CLI</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <sub>02 / UNDER THE FILESYSTEM</sub>
+      <h3><a href="https://github.com/ditzabcd/VoidZMount">VoidZMount ↗</a></h3>
+      <p>Kernel-level VFS path redirection for KernelSU and APatch, with a native command-line interface.</p>
+      <p><code>C</code> <code>Android</code> <code>VFS</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <sub>03 / THE KERNEL I RUN</sub>
+      <h3><a href="https://github.com/ditzabcd/VoidX-Arch">VoidX-Arch ↗</a></h3>
+      <p>My custom Arch Linux kernel, focused on the AMD hardware on my desk.</p>
+      <p><code>Linux kernel</code> <code>Arch</code> <code>AMD</code></p>
+    </td>
+    <td valign="top">
+      <sub>04 / A TERMINAL IN MY POCKET</sub>
+      <h3><a href="https://github.com/ditzabcd/YinTerminal">YinTerminal ↗</a></h3>
+      <p>A native Android terminal emulator and persistent shell client, built with Kotlin and Jetpack Compose.</p>
+      <p><code>Kotlin</code> <code>Compose</code> <code>Android</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <sub>05 / LESS ANDROID NOISE</sub>
+      <h3><a href="https://github.com/ditzabcd/YinZero-Universal">YinZero Universal ↗</a></h3>
+      <p>A native Android root module for verbose log reduction and wakelock tuning.</p>
+      <p><code>C11</code> <code>Root module</code> <code>Android</code></p>
+    </td>
+    <td valign="top">
+      <sub>06 / WORKING WITH MY HARDWARE</sub>
+      <h3><a href="https://github.com/ditzabcd/VoidX-Tune">VoidX-Tune ↗</a></h3>
+      <p>Power tuning and undervolting tools for AMD Stoney on Arch Linux.</p>
+      <p><code>C</code> <code>Power tuning</code> <code>AMD</code></p>
+    </td>
+  </tr>
+</table>
+
+### The daily setup
+
+<p>
+  <img src="./assets/desktop.svg" width="1280" alt="Illustration of my Arch and Sway desktop: a Voish terminal in Foot alongside Yazi, with a charcoal, cream, and peach palette." />
+</p>
+
+<sub>An illustration of the setup, with the same palette as my desktop.</sub>
+
+| Layer | What I use |
 | :--- | :--- |
-| [**Voish**](https://github.com/ditzabcd/voishshell) | My C11 shell. Interactive editing, pipelines, job control, and scripting. |
-| [**VoidZMount**](https://github.com/ditzabcd/VoidZMount) | Kernel-level VFS path redirection for KernelSU and APatch. |
-| [**VoidX-Arch**](https://github.com/ditzabcd/VoidX-Arch) | My custom Arch kernel, focused on AMD hardware. |
-| [**YinTerminal**](https://github.com/ditzabcd/YinTerminal) | An Android terminal built with Kotlin and Jetpack Compose. |
-| [**YinZero Universal**](https://github.com/ditzabcd/YinZero-Universal) | An Android root module for log reduction and wakelock tuning. |
-| [**VoidX-Tune**](https://github.com/ditzabcd/VoidX-Tune) | Power tuning and undervolting for AMD Stoney on Arch. |
+| System | **Arch Linux** · **VoidX** kernel · Wayland |
+| Desktop | **Sway** · **Foot** · **Fuzzel** |
+| Everyday tools | **Voish** shell · **Yazi** file manager · **nano** editor |
+| Development | **C** · shell · Kotlin · Python · GCC · Make |
+| Workflow | **Git** · **GitHub CLI** · **OpenCode** · Bun · Deno |
 
-### On my machine
+<details>
+  <summary><b>A few choices behind the setup</b></summary>
 
-**Desktop** &nbsp; Arch Linux / VoidX / Sway / Wayland / Foot / LZ4 zram<br />
-**Shell** &nbsp; Voish<br />
-**Code** &nbsp; C / shell / Kotlin / Python<br />
-**Build** &nbsp; GCC / Make / Clang + LLVM / Zig CC<br />
-**Tools** &nbsp; Git / gh / OpenCode / Bun / Deno
+- **Sway + Foot:** tiled windows and a terminal at the center of the desktop.
+- **Fuzzel:** a text-first launcher for opening what I need.
+- **Yazi + nano:** browse files and edit them without leaving the terminal.
+- **Voish:** use my own shell, find its rough edges, improve it, repeat.
+- **Charcoal, cream, peach:** one palette across the tools I look at all day.
+
+</details>
 
 ---
 
-[More repos](https://github.com/ditzabcd?tab=repositories) · [Telegram](https://t.me/ditzkrx6886)
+<p align="center">
+  <b>Usually in the terminal. Probably changing something.</b><br />
+  <a href="https://github.com/ditzabcd?tab=repositories">Explore the repos ↗</a> &nbsp; · &nbsp;
+  <a href="https://t.me/ditzkrx6886">Say hi on Telegram ↗</a>
+</p>

@@ -1,19 +1,60 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="470" viewBox="0 0 1280 470" role="img" aria-labelledby="title desc">
   <title id="title">hey, i'm ditz.</title>
-  <desc id="desc">A simple dark banner with warm cream lettering, a coral underline, and a hand-drawn terminal window.</desc>
-  <rect x="1" y="1" width="1198" height="318" rx="22" fill="#1c1920" stroke="#37313b"/>
-  <text x="61" y="72" fill="#b9a9b5" font-family="monospace" font-size="15">@ditzabcd</text>
-  <text x="57" y="160" fill="#f1e7d7" font-family="sans-serif" font-size="66" font-weight="700" letter-spacing="-2">hey, i'm ditz.</text>
-  <path d="M66 183Q163 177 271 182T440 179" fill="none" stroke="#ff9b86" stroke-width="5" stroke-linecap="round"/>
-  <text x="62" y="229" fill="#d4c5cb" font-family="sans-serif" font-size="23">C, kernels &amp; a shell of my own.</text>
-  <text x="63" y="277" fill="#aa99a6" font-family="monospace" font-size="13">arch + sway / usually in the terminal</text>
-  <g transform="rotate(-5 958 160)" fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M835 66Q827 67 828 81L825 237Q825 249 840 249L1081 247Q1097 247 1096 233L1099 80Q1100 65 1083 66Z" stroke="#85717f" stroke-width="3"/>
-    <path d="M830 102 1097 100" stroke="#594b58" stroke-width="2"/>
-    <circle cx="849" cy="84" r="4" fill="#ff9b86" stroke="none"/>
-    <circle cx="865" cy="84" r="4" fill="#85717f" stroke="none"/>
-    <circle cx="881" cy="84" r="4" fill="#594b58" stroke="none"/>
-    <path d="m870 145 22 17-23 16m41 3 30 0" stroke="#f1e7d7" stroke-width="5"/>
-    <path d="m1008 207 9 10 21-28" stroke="#ff9b86" stroke-width="4"/>
+  <desc id="desc">A charcoal, cream, and peach banner. A small setup. A lot to build. Beside the introduction, an illustrated terminal lists C, Linux, Android, and Voish.</desc>
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#e4ddd3" stroke-opacity=".035"/>
+    </pattern>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#e7ad95" stop-opacity=".11"/>
+      <stop offset="1" stop-color="#e7ad95" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="bounds"><rect x="1" y="1" width="1278" height="468" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#bounds)">
+    <rect width="1280" height="470" fill="#24252b"/>
+    <rect width="1280" height="470" fill="url(#grid)"/>
+    <circle cx="1120" cy="80" r="390" fill="url(#glow)"/>
+    <path d="M48 67H1232" stroke="#45434e"/>
+    <g font-family="'Adwaita Mono','DejaVu Sans Mono',monospace" font-size="13" letter-spacing="2">
+      <text x="49" y="43" fill="#e7ad95">DITZ / @DITZABCD</text>
+      <text x="1231" y="43" fill="#b6b0aa" text-anchor="end">PERSONAL WORKBENCH</text>
+    </g>
+    <g font-family="'DejaVu Sans',sans-serif">
+      <text x="47" y="165" fill="#f0e7dd" font-size="76" font-weight="700" letter-spacing="-4">hey, i'm ditz.</text>
+      <text x="51" y="222" fill="#e4ddd3" font-size="29">A small setup.</text>
+      <text x="51" y="264" fill="#e7ad95" font-size="29">A lot to build.</text>
+      <text x="52" y="322" fill="#b6b0aa" font-size="18">C, kernels, Android.</text>
+      <text x="52" y="350" fill="#b6b0aa" font-size="18">And a shell of my own.</text>
+    </g>
+    <path d="M54 185C140 180 226 190 334 184" fill="none" stroke="#e7ad95" stroke-width="3" stroke-linecap="round"/>
+    <g transform="translate(714 107)">
+      <rect x="7" y="9" width="510" height="273" rx="12" fill="#191a20" opacity=".5"/>
+      <rect width="510" height="273" rx="12" fill="#292a31" stroke="#58525b"/>
+      <path d="M0 39H510" stroke="#45434e"/>
+      <circle cx="23" cy="20" r="4" fill="#e7ad95"/>
+      <circle cx="39" cy="20" r="4" fill="#d8bc8b"/>
+      <circle cx="55" cy="20" r="4" fill="#b8c6a0"/>
+      <g font-family="'Adwaita Mono','DejaVu Sans Mono',monospace" font-size="15">
+        <text x="255" y="25" fill="#b6b0aa" text-anchor="middle" font-size="12">foot / voish</text>
+        <text x="25" y="78" fill="#e7ad95">~</text>
+        <text x="48" y="78" fill="#f0e7dd">$ cat about.txt</text>
+        <text x="25" y="119" fill="#9fb4c7">focus</text>
+        <text x="119" y="119" fill="#e4ddd3">systems &amp; useful tools</text>
+        <text x="25" y="151" fill="#b9a5c9">desktop</text>
+        <text x="119" y="151" fill="#e4ddd3">arch / sway / wayland</text>
+        <text x="25" y="183" fill="#b8c6a0">shell</text>
+        <text x="119" y="183" fill="#e4ddd3">voish, made here</text>
+        <text x="25" y="237" fill="#e7ad95">~</text>
+        <text x="48" y="237" fill="#f0e7dd">$</text>
+        <rect x="69" y="223" width="9" height="18" rx="1" fill="#e7ad95"/>
+      </g>
+    </g>
+    <path d="M48 405H1232" stroke="#45434e"/>
+    <g font-family="'Adwaita Mono','DejaVu Sans Mono',monospace" font-size="12" letter-spacing="1">
+      <text x="50" y="438" fill="#b6b0aa">LINUX AT THE DESK. ANDROID IN THE POCKET.</text>
+      <text x="1230" y="438" fill="#e7ad95" text-anchor="end">BUILD / USE / REFINE</text>
+    </g>
   </g>
+  <rect x="1" y="1" width="1278" height="468" rx="24" fill="none" stroke="#45434e"/>
 </svg>

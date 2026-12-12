@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="550" viewBox="0 0 1280 550" role="img" aria-labelledby="title desc">
+  <title id="title">The daily setup: Arch, Sway, Foot, Voish, and Yazi</title>
+  <desc id="desc">An illustration, not a screenshot. A Sway desktop with Roman numeral workspaces, a Voish terminal in Foot on the left, Yazi on the right, and a Fuzzel launcher below. The palette matches the desktop: charcoal, cream, and peach.</desc>
+  <defs>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#e4ddd3" opacity=".04"/></pattern>
+    <clipPath id="desktop"><rect x="1" y="1" width="1278" height="548" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#desktop)">
+    <rect width="1280" height="550" fill="#1e1f25"/>
+    <rect width="1280" height="550" fill="url(#dots)"/>
+    <rect width="1280" height="46" fill="#24252b"/>
+    <path d="M0 46H1280" stroke="#45434e"/>
+    <rect x="16" y="8" width="37" height="29" rx="5" fill="#e7ad95"/>
+    <g font-family="'Adwaita Mono','DejaVu Sans Mono',monospace" font-size="14">
+      <text x="35" y="28" fill="#24252b" text-anchor="middle">I</text>
+      <text x="73" y="28" fill="#b6b0aa">II</text>
+      <text x="119" y="28" fill="#b6b0aa">III</text>
+      <text x="176" y="28" fill="#b6b0aa">IV</text>
+      <text x="228" y="28" fill="#b6b0aa">V</text>
+      <text x="640" y="28" fill="#e4ddd3" text-anchor="middle">arch / sway</text>
+      <text x="1256" y="28" fill="#e7ad95" text-anchor="end">a little less clutter.</text>
+    </g>
+    <rect x="24" y="70" width="728" height="338" rx="8" fill="#24252b" stroke="#e7ad95" stroke-width="2"/>
+    <rect x="769" y="70" width="487" height="338" rx="8" fill="#24252b" stroke="#45434e" stroke-width="2"/>
+    <path d="M24 106H752M769 106H1256" stroke="#45434e"/>
+    <g font-family="'Adwaita Mono','DejaVu Sans Mono',monospace">
+      <text x="46" y="94" fill="#e7ad95" font-size="12">foot / voish</text>
+      <text x="1234" y="94" fill="#b6b0aa" font-size="12" text-anchor="end">yazi / projects</text>
+      <g font-size="18">
+        <text x="48" y="146" fill="#b8c6a0">ditz</text>
+        <text x="95" y="146" fill="#b6b0aa">@</text>
+        <text x="109" y="146" fill="#9fb4c7">arch</text>
+        <text x="48" y="181" fill="#e7ad95">~/projects</text>
+        <text x="173" y="181" fill="#e4ddd3">$ cat setup.txt</text>
+        <text x="48" y="226" fill="#b6b0aa">system</text>
+        <text x="181" y="226" fill="#e4ddd3">Arch Linux + VoidX</text>
+        <text x="48" y="258" fill="#b6b0aa">desktop</text>
+        <text x="181" y="258" fill="#e4ddd3">Sway / Wayland / Foot</text>
+        <text x="48" y="290" fill="#b6b0aa">daily</text>
+        <text x="181" y="290" fill="#e4ddd3">Voish / Yazi / nano / Fuzzel</text>
+        <text x="48" y="322" fill="#b6b0aa">palette</text>
+        <text x="181" y="322" fill="#e4ddd3">charcoal / cream / peach</text>
+        <text x="48" y="376" fill="#e7ad95">$</text>
+        <rect x="70" y="360" width="10" height="20" fill="#e7ad95"/>
+      </g>
+      <path d="M898 107V407" stroke="#45434e"/>
+      <g font-size="15">
+        <text x="790" y="146" fill="#b6b0aa">home/</text>
+        <text x="790" y="180" fill="#e7ad95">projects/</text>
+        <text x="790" y="214" fill="#b6b0aa">docs/</text>
+        <rect x="911" y="126" width="330" height="31" rx="3" fill="#45434e"/>
+        <text x="927" y="147" fill="#f0e7dd">voish/</text>
+        <text x="927" y="182" fill="#9fb4c7">VoidZMount/</text>
+        <text x="927" y="217" fill="#9fb4c7">VoidX-Arch/</text>
+        <text x="927" y="252" fill="#9fb4c7">YinTerminal/</text>
+        <text x="927" y="287" fill="#9fb4c7">YinZero-Universal/</text>
+        <text x="927" y="322" fill="#9fb4c7">VoidX-Tune/</text>
+        <text x="790" y="384" fill="#b6b0aa" font-size="12">browse in Yazi. edit in nano.</text>
+      </g>
+    </g>
+    <rect x="320" y="432" width="640" height="58" rx="9" fill="#24252b" stroke="#e7ad95"/>
+    <g font-family="'Adwaita Mono','DejaVu Sans Mono',monospace" font-size="15">
+      <text x="343" y="468" fill="#e7ad95">run &gt;</text>
+      <text x="414" y="468" fill="#e4ddd3">foot</text>
+      <text x="938" y="468" fill="#b6b0aa" font-size="12" text-anchor="end">fuzzel</text>
+    </g>
+    <g transform="translate(24 514)">
+      <rect width="18" height="12" rx="3" fill="#35363d"/>
+      <rect x="26" width="18" height="12" rx="3" fill="#d58d91"/>
+      <rect x="52" width="18" height="12" rx="3" fill="#b8c6a0"/>
+      <rect x="78" width="18" height="12" rx="3" fill="#d8bc8b"/>
+      <rect x="104" width="18" height="12" rx="3" fill="#9fb4c7"/>
+      <rect x="130" width="18" height="12" rx="3" fill="#b9a5c9"/>
+      <rect x="156" width="18" height="12" rx="3" fill="#9fc2bc"/>
+      <rect x="182" width="18" height="12" rx="3" fill="#e4ddd3"/>
+      <rect x="208" width="18" height="12" rx="3" fill="#e7ad95"/>
+    </g>
+    <text x="1256" y="525" fill="#b6b0aa" text-anchor="end" font-family="'Adwaita Mono','DejaVu Sans Mono',monospace" font-size="11" letter-spacing="1">WORKSPACE I / ILLUSTRATION</text>
+  </g>
+  <rect x="1" y="1" width="1278" height="548" rx="18" fill="none" stroke="#45434e"/>
+</svg>
